@@ -4,7 +4,7 @@ MARMOT is an R-based analysis script that helps you generate publication-ready f
 
 ## **What you'll find here:**
 This wiki will guide you through:
-* Exporting your .fcs files from FlowJo (because nothing's worse than starting with the wrong files)
+* Exporting your .fcs files from FlowJo (because nothing's worse than starting with the wrong files :wine_glass:)
 * Filling in the metadata sheet without falling into the trap of typos or other small but highly annoying mistakes
 * Running MARMOT yourself in RStudio — no magic spells needed
 * Using the Shiny app to make your figures even prettier (yes, it's possible!)
