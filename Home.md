@@ -13,3 +13,13 @@ We'll update this wiki step by step.
 Stay tuned! 
 
 The Marmots
+
+## Fill in the Metadata - Tips and Tricks
+R is super sensitive to cases — let's prevent any headaches by using the correct marker names from the start!
+There's an easy way to get them: export directly from FlowJo like this:
+![HowToMarkerNames](https://github.com/user-attachments/assets/6ae102d1-9e7d-442f-8a5d-8c264bc80006)
+
+
+
+
+
