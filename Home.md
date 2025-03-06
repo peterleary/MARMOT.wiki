@@ -1,6 +1,6 @@
 # **Welcome to the MARMOT wiki!**
 
-MARMOT is an R-based analysis script that helps you generate publication-ready figures from your flow cytometry data — with minimal coding effort (because you've got better things to do, right?).
+MARMOT is an R-based analysis script that helps you generate publication-ready figures from your flow cytometry data — with minimal coding effort (because you've got better things to do, right? 💫).
 
 ## **What you'll find here:**
 This wiki will guide you through:
@@ -12,7 +12,7 @@ This wiki will guide you through:
 We'll update this wiki step by step. 
 Stay tuned! 
 
-The Marmots
+The Marmots :mountain_snow: :switzerland:
 
 ## Fill in the Metadata - Tips and Tricks
 R is super sensitive to cases — let's prevent any headaches by using the correct marker names from the start!
