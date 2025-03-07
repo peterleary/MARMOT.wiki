@@ -17,10 +17,15 @@ To help with this decision, MARMOT includes a **K-tree**, which provides an over
 If you are using a clustering algorithm that relies on nearest-neighbor or metacluster values, you should check whether the clusters remain stable across different values. If clusters shift dramatically, it may indicate that your k-value is too high or too low.
 
 In short:
+
 ✔️ **Start with a slightly higher k** to capture fine-grained differences.
+
 ✔️ **Use the K-tree** to visualize clustering stability.
+
 ✔️ **Merge clusters post-hoc** based on biological markers and relevance.
+
 ✔️ **Check cluster consistency** across different settings.
+
 
 This way, you avoid both under-clustering (losing meaningful distinctions) and over-clustering (creating unnecessary complexity).
 
