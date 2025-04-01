@@ -4,7 +4,7 @@ On this Wiki page, you'll find general recommendations for designing experiments
 
 ## Which dimensionality reduction (DR) algorithm should I use?
 
-While the big DR debate of 2023/2024 has subsided somewhat, these Swiss marmots remain steadfastly neutral in the debate. All the DRs can very easily be influenced by the markers, transformations and cofactors, and DR-specific settings used. Interpretation of the DR plots should be limited to highlighting populations of interest. 
+While the big DR debate of 2023/2024 has subsided somewhat, these Swiss marmots remain steadfastly neutral on the topic. All DR results can very easily be influenced by the markers, transformations and cofactors, and DR-specific settings used. We use DRs mostly for QC (identifying cells that escaped our gating) and to aid with cluster labelling, and we try to avoid over-interpreting the ordination of our cells.
 
 ## What is the best clustering algorithm?
 
