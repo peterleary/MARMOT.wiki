@@ -1,4 +1,4 @@
-Welcome to the MARMOT wiki!
+Grüezi mitenand! Welcome to the MARMOT wiki!
 
 # Getting Started 
 
