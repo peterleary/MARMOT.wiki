@@ -10,6 +10,8 @@ While the big DR debate of 2023/2024 has subsided somewhat, these Swiss marmots 
 
 They're all great! We would suggest running multiple versions of the pipeline so you can try more than one! Anecdotally, that is to say without any attempt at scientific explanations for these observations, we find that FlowSOM is fast but can sometimes be stubborn about not sub-clustering certain populations, Rphenograph is slow but looks more similar to scRNA methods with its clustering, and PARC seems to be some sort of middle ground. FastPG is super fast but as far as we can tell, it seems to have some issue with seeds meaning it's not reproducible. 
 
+Try saving multiple versions of the metadata file where you've selected different clustering methods, run the pipeline with a different `title`, and compare the results. Ideally, the same trends and patterns will be present! 
+
 ## How do I choose the optimal k-value for clustering?
 
 Choosing the right **k-value** (to define the number of clusters) is a key step in clustering analysis, but there is no one-size-fits-all answer. The best choice depends on your dataset, biological context, and the goals of your analysis.
