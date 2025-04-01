@@ -22,6 +22,8 @@ If you are using a clustering algorithm that relies on nearest-neighbor or metac
 
 In short:
 
+✔️ **Use even numbers for FlowSOM and odd numbers for Phonograph/PARC.**
+
 ✔️ **Start with a slightly higher k** to capture fine-grained differences.
 
 ✔️ **Use the K-tree** to visualize clustering stability.
