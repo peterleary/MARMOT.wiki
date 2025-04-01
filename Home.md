@@ -2,7 +2,7 @@ Welcome to the MARMOT wiki!
 
 # Getting Started 
 
-Please refer to [this](../Getting-Started-with-MARMOT) page for some tips and tricks about getting your data from FlowJO to MARMOT
+Please refer to [this](../Getting-Started-with-MARMOT) page for some tips and tricks about getting your data from FlowJo to MARMOT
 
 # Best DR, Clustering, K Options
 
