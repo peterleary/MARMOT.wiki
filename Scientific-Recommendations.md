@@ -28,7 +28,7 @@ In short:
 
 ✔️ **Start with a slightly higher k** to capture fine-grained differences.
 
-✔️ **Use the K-tree** to visualize clustering stability.
+✔️ **Use the K-tree** to visualise clustering stability.
 
 ✔️ **Merge clusters post-hoc** based on biological markers and relevance.
 
