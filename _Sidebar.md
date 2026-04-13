@@ -1,6 +1,6 @@
 ## :mountain_snow: MARMOT Wiki
 
-- [MARMOT Home](Home)
+- [Home](Home)
 
 ---
 
