@@ -2,15 +2,57 @@
 
 On this Wiki page, you'll find general recommendations for designing experiments with MARMOT. These guidelines are based on our **own experiences** and should be adapted to your specific needs – they are not set in stone. :rock:
 
+---
+
 ## Which dimensionality reduction (DR) algorithm should I use?
 
-While the big DR debate of 2023/2024 has subsided somewhat, these Swiss marmots remain steadfastly neutral on the topic. All DR results can very easily be influenced by the markers, transformations and cofactors, and DR-specific settings used. We use DRs mostly for QC (identifying cells that escaped our gating) and to aid with cluster labelling, and we try to avoid over-interpreting the ordination of our cells.
+While the big DR debate of 2023/2024 has subsided somewhat, these Swiss marmots remain steadfastly neutral on the topic. 
+
+All DR results are highly sensitive to:
+- marker selection  
+- data transformation and cofactors  
+- algorithm-specific parameters 
+
+We use DRs mostly for QC (identifying cells that escaped our gating) and to aid with cluster labelling, and we try to avoid over-interpreting the ordination of our cells.
+
+### Practical recommendations
+
+In practice, we have found that different algorithms emphasise different aspects of the data:
+
+#### **t-SNE**
+- Strongly emphasises **local structure**  
+- Pulls nearest neighbours tightly together  
+- Highlights **fine-grained subpopulations**  
+
+👉 We prefer t-SNE when investigating subtle heterogeneity within a population  
+(e.g. identifying subpopulations within Tregs)
+
+#### **UMAP / PaCMAP**
+- Better preserves aspects of the **global structure**  
+- Maintains relationships between broader cell lineages  
+- Produces more **coherent “islands” of major populations**  
+
+👉 We prefer UMAP or PaCMAP for broader datasets  
+(e.g. CD45⁺ cells), where distinct populations such as:
+- CD4 T cells  
+- macrophages  
+- B cells  
+
+should form clearly separated clusters
+
+#
+💡 No single DR method is “correct” — the choice depends on your biological question.  
+We recommend trying multiple approaches and using them as **complementary views**, rather than relying on a single embedding.
+
+---
 
 ## What is the best clustering algorithm?
 
-They're all great! We would suggest running multiple versions of the pipeline so you can try more than one! Anecdotally, that is to say without any attempt at scientific explanations for these observations, we find that FlowSOM is fast but can sometimes be stubborn about not sub-clustering certain populations, Rphenograph is slow but looks more similar to scRNA methods with its clustering, and PARC seems to be some sort of middle ground. FastPG is super fast but as far as we can tell, it seems to have some issue with seeds meaning it's not reproducible. 
+They're all great! We would suggest running multiple versions of the pipeline so you can try more than one! Anecdotally, that is to say without any attempt at scientific explanations for these observations, we find that FlowSOM is fast but can sometimes be stubborn about not sub-clustering certain populations, Rphenograph is slow but looks more similar to scRNA methods with its clustering, and PARC seems to be some sort of middle ground. FastPG is super fast but as far as we can tell, it seems to have some issue with seeds meaning it's not reproducible. (This issue is addressed in **MFastPG**, which improves reproducibility. Still, it remains the marmots’ least favourite clustering approach.)
 
-Try saving multiple versions of the metadata file where you've selected different clustering methods, run the pipeline with a different `title`, and compare the results. Ideally, the same trends and patterns will be present! 
+💡 Run multiple versions of the metadata file where you've selected different clustering methods (using a different "title") and compare the results. Ideally, the same trends and patterns will be present! 
+
+---
 
 ## How do I choose the optimal k-value for clustering?
 
@@ -37,6 +79,7 @@ In short:
 
 This way, you avoid both under-clustering (losing meaningful distinctions) and over-clustering (creating unnecessary complexity).
 
+---
 ## How do I know what cofactors to use? 
 
 The dreaded question in high dimensional flow cytometry. The marmots ventured far and wide to get a good answer for this, and you will see in the example metadata included in the pipeline that, for spectral data, a single value of 2500 was chosen for every marker. This is not an endorsement of such an approach per se, and we would strongly encourage users to explore ways such as toying with different cofactors in tools such as Cytobank. 
