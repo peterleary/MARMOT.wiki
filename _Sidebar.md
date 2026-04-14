@@ -18,6 +18,7 @@
 - [Clustering Algorithms](Clustering)
 - [Cofactors](Cofactors)
 - [Quality Control](QC)
+- [MARMOT internal implementations](MARMOT-internal-implementations)
 
 
 ---
