@@ -17,13 +17,12 @@ Please refer to [this](Metadata-Tips-and-Tricks) and [this](Exporting-FCS-Files-
 * Filling in the metadata sheet without falling into the trap of typos or other small but highly annoying mistakes
 
 ---
-# Best DR, Clustering, K Options
-
-Take a look at [this](Scientific-Recommendations) page to see the marmots' favourite DR and clustering algorithms and options 
+# Best DR, Clustering, K Options, QC 
 
 **What you'll find here:**
 * A guide through the jungle of terms like UMAP, t-SNE… and wait, what was FlowAI again?
 
+Take a look at [this](DR)+[this](Clustering)+[this](Cofactors)+[this](QC) pages to see the marmots' favourite DR and clustering algorithms and other options.
 You'll find general recommendations for designing experiments with MARMOT. These guidelines are based on our **own experiences** and should be adapted to your specific needs – they are not set in stone. :rock:
 
 ---
