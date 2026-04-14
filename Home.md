@@ -24,6 +24,8 @@ Take a look at [this](Scientific-Recommendations) page to see the marmots' favou
 **What you'll find here:**
 * A guide through the jungle of terms like UMAP, t-SNE… and wait, what was FlowAI again?
 
+You'll find general recommendations for designing experiments with MARMOT. These guidelines are based on our **own experiences** and should be adapted to your specific needs – they are not set in stone. :rock:
+
 ---
 # References 
 
