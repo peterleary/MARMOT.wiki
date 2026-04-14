@@ -17,7 +17,7 @@ Please refer to [this](Metadata-Tips-and-Tricks) and [this](Exporting-FCS-Files-
 * Filling in the metadata sheet without falling into the trap of typos or other small but highly annoying mistakes
 
 ---
-# Best DR, Clustering, K Options, QC 
+# Scientific Recommendations
 
 **What you'll find here:**
 * A guide through the jungle of terms like UMAP, t-SNE… and wait, what was FlowAI again?
