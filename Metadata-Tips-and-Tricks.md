@@ -17,7 +17,7 @@ Condition names are used inside R — so they need to follow some simple rules:
 **Don’t:**
 - ❌ Start with a number  
 - ❌ Use spaces  
-- ❌ Use special characters (hyphens (`-`) are be fine)
+- ❌ Use special characters (hyphens (`-`) are fine)
 
 **Examples:**
 - ✅ `Control`
@@ -73,7 +73,7 @@ Before running MARMOT, take 1 minute to check:
 - 🔁 Do all “conditions to test” actually exist in your condition column?
 - 🔁 Do file names match your FlowJo exports 1:1?
 
-💡 *Reality check:* Most errors come from tiny inconsistencies — not from complicated bugs.
+💡 *Most errors come from inconsistencies — not from complicated bugs.*
 
 ---
 
