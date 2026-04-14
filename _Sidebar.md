@@ -6,7 +6,7 @@
 
 ### Getting Started
 - [Exporting FCS Files from FlowJo](Exporting-FCS-Files-from-FlowJo)
-- [Getting Started with MARMOT](Getting-Started-with-MARMOT)
+- [Metadata Tips and Tricks](Metadata-Tips-and-Tricks)
 
 
 ---
