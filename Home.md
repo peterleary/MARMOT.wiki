@@ -24,7 +24,10 @@ If you struggle to open the app check out [this](Opening-the-MARMOT-App-on-macOS
 **What you'll find here:**
 * A guide through the jungle of terms like UMAP, t-SNE… and wait, what was FlowAI again?
 
-Take a look at [this](DR)+[this](Clustering)+[this](Cofactors)+[this](QC) pages to see the marmots' favourite DR and clustering algorithms and other options.
+👉 Take a look at [this](DR)+[this](Clustering)+[this](Cofactors)+[this](QC) pages to see the marmots' favourite DR and clustering algorithms and other options.
+
+👉 To learn more about the internal fallback implementations included in MARMOT (e.g. Mparc, Mpacmap, Mphenograph), see the [this](MARMOT-internal-implementations) page.
+
 You'll find general recommendations for designing experiments with MARMOT. These guidelines are based on our **own experiences** and should be adapted to your specific needs – they are not set in stone. :rock:
 
 ---
