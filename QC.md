@@ -21,7 +21,7 @@
   - low-quality tails  
   - unstable acquisition regions  
 
-👉 We experiences it often as more "aggressive" than flowAI  
+👉 We experienced it often as more "aggressive" than flowAI  
 
 #
 
