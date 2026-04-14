@@ -5,8 +5,10 @@
 ---
 
 ### Getting Started
+
 - [Exporting FCS Files from FlowJo](Exporting-FCS-Files-from-FlowJo)
 - [Metadata Tips and Tricks](Metadata-Tips-and-Tricks)
+- [Opening the MARMOT App on macOS](Opening-the-MARMOT-App-on-macOS)
 
 
 ---
