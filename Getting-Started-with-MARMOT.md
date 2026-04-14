@@ -17,15 +17,15 @@ Condition names are used inside R — so they need to follow some simple rules:
 **Don’t:**
 - ❌ Start with a number  
 - ❌ Use spaces  
-- ❌ Use hyphens (`-`) or special characters  
+- ❌ Use special characters (hyphens (`-`) are be fine)
 
 **Examples:**
 - ✅ `Control`
 - ✅ `Treatment_A`
 - ✅ `Hpylori_positive`
 - ❌ `1st_group`
-- ❌ `Treatment-A`
-- ❌ `Treatment A`
+- ❌ `Treatment--A`
+- ❌ `Treatment A `
 
 💡 *Tip:* Once you choose a name — stick to it everywhere.
 
@@ -38,7 +38,7 @@ This column defines the comparisons MARMOT will run.
 **Format:**
 condition1 over condition2
 
-- ❗ No extra spaces — even a single one can break things
+- ❗ No extra spaces — even a single one can break things (we tried to account for that but might have missed speecial cases)
 
 **Examples:**
 - ✅ `TreatmentA over Control`
