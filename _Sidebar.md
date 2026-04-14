@@ -12,7 +12,11 @@
 ---
 
 ### Scientific Recommendations
-- [Scientific Recommendations](Scientific-Recommendations)
+- [Dimension Reduction](DR)
+- [Clustering Algorithms](Clustering)
+- [Cofactors](Cofactors)
+- [Quality Control](QC)
+
 
 ---
 
