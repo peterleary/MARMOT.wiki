@@ -10,7 +10,7 @@ The Marmots :mountain_snow: :switzerland:
 ---
 # Getting Started 
 
-Please refer to [this](Getting-Started-with-MARMOT) page for some tips and tricks about getting your data from FlowJo to MARMOT
+Please refer to [this](Metadata-Tips-and-Tricks) and [this](Exporting-FCS-Files-from-FlowJo) page for some tips and tricks about getting your data from FlowJo to MARMOT
 
 **What you'll find here:**
 * Exporting your .fcs files from FlowJo (because nothing's worse than starting with the wrong files :wine_glass:)
