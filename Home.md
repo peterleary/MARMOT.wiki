@@ -16,7 +16,7 @@ Please refer to [this](Metadata-Tips-and-Tricks) and [this](Exporting-FCS-Files-
 * Exporting your .fcs files from FlowJo (because nothing's worse than starting with the wrong files :wine_glass:)
 * Filling in the metadata sheet without falling into the trap of typos or other small but highly annoying mistakes
 
-If you struggle to open the app check out [this](Opening-the-MARMOT-App-on-macOS) page.
+If you struggle to open the app check out [this](Opening-the-MARMOT-App-on-macOS) or [this](Opening-the-MARMOT-App-on-Windows) page.
 
 ---
 # Scientific Recommendations
