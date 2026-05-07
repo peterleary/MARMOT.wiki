@@ -17,7 +17,7 @@ Condition names are used inside R — so they need to follow some simple rules:
 **Don’t:**
 - ❌ Start with a number  
 - ❌ Use spaces  
-- ❌ Use special characters (hyphens (`-`) are fine)
+- ❌ Use special characters (also avoid hyphens (`-`))
 
 **Examples:**
 - ✅ `Control`
